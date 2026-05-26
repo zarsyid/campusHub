@@ -1,0 +1,42 @@
+   * { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+    body {
+      background: linear-gradient(135deg, #1a2fce 0%, #2a3fe0 40%, #1e3ac8 70%, #162eb8 100%);
+      background-attachment: fixed;
+      min-height: 100vh;
+    }
+
+    .card-shadow {
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+
+    /* Kustomisasi Scrollbar */
+    .scrollable::-webkit-scrollbar { width: 6px; }
+    .scrollable::-webkit-scrollbar-track { background: transparent; }
+    .scrollable::-webkit-scrollbar-thumb { background: #e5e7eb; border-radius: 10px; }
+    .scrollable:hover::-webkit-scrollbar-thumb { background: #d1d5db; }
+
+    /* Transisi interaktif */
+    .task-item {
+      transition: all 0.2s ease-in-out;
+    }
+    .task-item:hover {
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #3b54f5 0%, #2a40e8 100%);
+      transition: all 0.2s;
+    }
+    .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(59, 84, 245, 0.3); }
+
+    select { appearance: none; -webkit-appearance: none; }
+
+    /* Custom Media Queries tambahan untuk responsivitas ekstra */
+    @media (max-width: 1024px) {
+      .desktop-detail { display: none !important; }
+      .mobile-detail { display: block; }
+    }
+    @media (min-width: 1025px) {
+      .mobile-detail { display: none !important; }
+    }

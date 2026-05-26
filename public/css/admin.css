@@ -1,0 +1,9 @@
+body { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); background-attachment: fixed; }
+.bag-tabel{
+    background-color: rgb(228, 228, 228);
+}
+
+.kepala-tabel{
+    background-color: rgb(111, 127, 218);
+    color: white;
+}
